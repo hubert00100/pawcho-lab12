@@ -1,0 +1,2 @@
+172.18.0.1 - - [09/Jun/2026:20:18:25 +0000] "GET / HTTP/1.1" 200 42 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0" "-"
+172.18.0.1 - - [09/Jun/2026:20:18:26 +0000] "GET /favicon.ico HTTP/1.1" 404 153 "http://localhost:8083/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0" "-"
